@@ -1,0 +1,354 @@
+
+UNIVERSIDAD INTERNACIONAL DEL ECUADOR (UIDE)
+
+PROYECTO: JUEGO DE LA SERPIENTE
+
+Estudiante: Jhostin Andrés Rodríguez Bustamante
+Carrera: Ingeniería en Ciberseguridad
+Asignatura: Desarrollo de Software
+Lenguaje de programación: Python
+Entorno de desarrollo: Visual Studio Code
+
+==================================================
+1. INTRODUCCIÓN
+==================================================
+
+El presente proyecto consiste en el desarrollo de un videojuego
+llamado Juego de la Serpiente, utilizando el lenguaje de
+programación Python y la biblioteca Tkinter para crear una
+interfaz gráfica.
+
+El juego permite controlar una serpiente mediante las flechas
+del teclado. El objetivo es consumir alimentos, aumentar el
+tamaño de la serpiente y conseguir la mayor puntuación posible
+sin chocar contra los límites del tablero o contra su propio
+cuerpo.
+
+==================================================
+2. PLANTEAMIENTO DEL PROBLEMA
+==================================================
+
+Se identificó la necesidad de desarrollar una aplicación
+interactiva que permita aplicar conocimientos fundamentales
+de programación.
+
+El problema consiste en controlar el movimiento de una
+serpiente, detectar sus colisiones, generar alimentos y
+administrar un sistema de puntuación que conserve el récord
+máximo del jugador.
+
+==================================================
+3. OBJETIVOS
+==================================================
+
+3.1 Objetivo general
+
+Desarrollar un videojuego funcional mediante Python,
+aplicando estructuras de control, funciones, eventos y
+almacenamiento local de información.
+
+3.2 Objetivos específicos
+
+- Implementar el movimiento de la serpiente mediante teclado.
+- Crear un sistema de generación de alimentos.
+- Programar el crecimiento de la serpiente y la puntuación.
+- Detectar colisiones con paredes y con el propio cuerpo.
+- Incorporar opciones para pausar y reiniciar.
+- Guardar el récord máximo entre partidas.
+
+==================================================
+4. REQUISITOS FUNCIONALES
+==================================================
+
+RF-01. Mostrar la interfaz gráfica del juego.
+RF-02. Permitir el movimiento mediante las flechas.
+RF-03. Evitar cambios directos de 180 grados.
+RF-04. Mover automáticamente la serpiente.
+RF-05. Generar alimentos en posiciones libres.
+RF-06. Detectar cuando la serpiente consume comida.
+RF-07. Aumentar su longitud y puntuación.
+RF-08. Mostrar el puntaje actual y el récord.
+RF-09. Detectar colisiones con los límites.
+RF-10. Detectar colisiones con el propio cuerpo.
+RF-11. Mostrar el mensaje GAME OVER.
+RF-12. Conservar el récord máximo.
+RF-13. Permitir pausar y continuar.
+RF-14. Permitir reiniciar la partida.
+RF-15. Mostrar un mensaje de victoria al completar el tablero.
+
+==================================================
+5. REQUISITOS NO FUNCIONALES
+==================================================
+
+Usabilidad: la interfaz presenta controles sencillos y
+visibles para facilitar la experiencia del jugador.
+
+Rendimiento: el movimiento se realiza mediante intervalos
+programados para mantener una ejecución fluida.
+
+Fiabilidad: el programa comprueba las colisiones y controla
+la actualización de los puntos.
+
+Mantenibilidad: el código está organizado mediante
+funciones que permiten identificar las responsabilidades
+de cada proceso.
+
+Compatibilidad: el programa utiliza Python y Tkinter,
+y está diseñado para ejecutarse en equipos compatibles
+con estas herramientas.
+
+==================================================
+6. HERRAMIENTAS UTILIZADAS
+==================================================
+
+- Python: lenguaje utilizado para desarrollar la lógica.
+- Visual Studio Code: entorno utilizado para escribir
+  y ejecutar el programa.
+- Tkinter: biblioteca utilizada para la interfaz gráfica.
+- Random: módulo utilizado para generar posiciones
+  aleatorias de los alimentos.
+
+==================================================
+7. DESCRIPCIÓN DEL FUNCIONAMIENTO
+==================================================
+
+Al ejecutar el programa se abre una ventana gráfica que
+contiene el título, el marcador y el tablero.
+
+La serpiente comienza en una posición inicial y se mueve
+automáticamente.
+
+El jugador utiliza las flechas para cambiar la dirección.
+Cuando la serpiente consume un alimento, aumenta su longitud
+y recibe puntos.
+
+El programa comprueba continuamente si existe una colisión.
+Cuando ocurre, finaliza la partida y muestra GAME OVER.
+
+También permite pausar, continuar y reiniciar la partida.
+
+==================================================
+8. ALMACENAMIENTO DE INFORMACIÓN
+==================================================
+
+El proyecto utiliza un archivo denominado record.txt
+para almacenar el récord máximo del jugador.
+
+Al iniciar el programa, se intenta leer el valor guardado.
+Cuando se obtiene una puntuación superior al récord anterior,
+el programa actualiza el archivo.
+
+De esta manera, el récord puede conservarse después de
+cerrar la aplicación.
+
+==================================================
+9. PRUEBAS REALIZADAS
+==================================================
+
+Se realizaron pruebas funcionales para comprobar el
+comportamiento del videojuego:
+
+Prueba 1: ejecución de la aplicación.
+Resultado esperado: apertura de la ventana gráfica.
+
+Prueba 2: movimiento de la serpiente.
+Resultado esperado: respuesta a las flechas del teclado.
+
+Prueba 3: consumo de alimentos.
+Resultado esperado: crecimiento y aumento de puntos.
+
+Prueba 4: pausa y continuación.
+Resultado esperado: detención y reanudación del movimiento.
+
+Prueba 5: reinicio.
+Resultado esperado: nueva partida con puntuación en cero.
+
+Prueba 6: detección de colisiones.
+Resultado esperado: finalización de la partida.
+
+Prueba 7: conservación del récord.
+Resultado esperado: recuperación del récord guardado.
+
+==================================================
+10. RESULTADOS OBTENIDOS
+==================================================
+
+Se obtuvo una aplicación gráfica funcional que permite
+jugar, controlar el movimiento de una serpiente, consumir
+alimentos, acumular puntos y conservar un récord máximo.
+
+Las pruebas realizadas permitieron comprobar las
+funcionalidades principales del sistema.
+
+==================================================
+11. LIMITACIONES DEL PROYECTO
+==================================================
+
+El videojuego está diseñado para un solo jugador.
+
+El récord se almacena localmente en un archivo de texto.
+No dispone de conexión a internet, multijugador ni
+almacenamiento remoto.
+
+La aplicación requiere un entorno compatible con Python
+y Tkinter para su ejecución.
+
+==================================================
+12. CONCLUSIONES
+==================================================
+
+El desarrollo del Juego de la Serpiente permitió aplicar
+conocimientos de programación mediante la construcción
+de una aplicación interactiva.
+
+Durante el proyecto se trabajó con variables, funciones,
+condiciones, ciclos, eventos y archivos para almacenar
+información.
+
+La implementación permitió comprender cómo se relacionan
+la lógica de programación y la interfaz gráfica para
+construir un programa funcional.
+
+==================================================
+13. RECOMENDACIONES
+==================================================
+
+Se recomienda continuar mejorando el videojuego mediante
+nuevos niveles, diferentes velocidades, sonidos y opciones
+de personalización.
+
+También se recomienda mantener copias de seguridad del
+código y realizar pruebas después de cada modificación.
+
+==================================================
+14. RELACIÓN CON EL IMPACTO DE LAS NUEVAS TECNOLOGÍAS
+==================================================
+
+Las nuevas tecnologías han transformado la manera en que
+las personas realizan actividades, acceden a información,
+se comunican y solucionan problemas.
+
+El desarrollo del Juego de la Serpiente representa una
+aplicación práctica de estas tecnologías mediante la
+creación de un software interactivo.
+
+A través de Python y Tkinter se construyó una aplicación
+que permite al usuario interactuar con un sistema
+informático en tiempo real.
+
+Este proyecto demuestra cómo la programación permite
+transformar una idea en una solución funcional, aplicando
+herramientas tecnológicas para resolver una necesidad
+concreta de entretenimiento e interacción.
+
+==================================================
+15. BENEFICIOS E IMPLICACIONES SOCIALES
+==================================================
+
+El desarrollo de aplicaciones informáticas ofrece
+beneficios en diferentes ámbitos de la sociedad.
+
+En este proyecto se identifican los siguientes:
+
+- Accesibilidad: una interfaz sencilla facilita la
+  interacción del usuario con el programa.
+- Aprendizaje: el desarrollo permite comprender la lógica
+  de programación y la resolución de problemas.
+- Innovación: demuestra cómo se pueden crear soluciones
+  digitales utilizando herramientas disponibles.
+- Entretenimiento: ofrece una actividad interactiva
+  mediante un videojuego.
+
+También implica responsabilidades relacionadas con la
+calidad del software, la protección de los datos y el
+uso adecuado de los recursos tecnológicos.
+
+==================================================
+16. ANÁLISIS DEL PROYECTO
+==================================================
+
+El desarrollo permitió identificar la relación entre
+el diseño, la programación y la arquitectura del software.
+
+Los diagramas elaborados representan el funcionamiento
+del sistema antes de su implementación, mientras que
+el código Python materializa las funciones diseñadas.
+
+Las pruebas realizadas permitieron observar que la
+aplicación responde a los controles, actualiza la
+puntuación, detecta colisiones y conserva el récord.
+
+Esto demuestra la importancia de organizar el código,
+realizar pruebas y verificar el comportamiento de
+una aplicación antes de considerarla terminada.
+
+==================================================
+17. LIMITACIONES E IMPLICACIONES
+==================================================
+
+El proyecto presenta algunas limitaciones:
+
+- Está diseñado para un solo jugador.
+- No utiliza almacenamiento en la nube.
+- No dispone de conexión a internet ni modo multijugador.
+- El récord se conserva mediante un archivo local.
+- Su ejecución requiere un entorno compatible con
+  Python y Tkinter.
+
+Como posible mejora, se podrían incorporar niveles,
+sonidos, estadísticas, almacenamiento remoto y opciones
+de accesibilidad.
+
+Estas mejoras permitirían ampliar las posibilidades
+del sistema y mejorar la experiencia de los usuarios.
+
+==================================================
+18. PROYECCIÓN FUTURA
+==================================================
+
+El proyecto puede evolucionar mediante la incorporación
+de nuevas funcionalidades y tecnologías.
+
+Entre las mejoras propuestas se encuentran:
+
+- Diferentes niveles de dificultad.
+- Clasificación de puntuaciones.
+- Diseño adaptable a distintos dispositivos.
+- Almacenamiento de estadísticas.
+- Nuevas opciones de personalización.
+
+La evolución del software demuestra que las soluciones
+informáticas pueden mejorarse continuamente de acuerdo
+con las necesidades de sus usuarios.
+
+==================================================
+19. INTEGRACIÓN DE LAS CUATRO UNIDADES
+==================================================
+
+UNIDAD 1. DISEÑO Y PLANIFICACIÓN
+
+Se identificó el problema, se definió el alcance del
+videojuego y se elaboraron diagramas para representar
+sus funcionalidades y arquitectura.
+
+UNIDAD 2. CONFIGURACIÓN DEL ENTORNO
+
+Se preparó el entorno de desarrollo utilizando Python
+y Visual Studio Code, organizando los archivos
+necesarios para implementar el proyecto.
+
+UNIDAD 3. DESARROLLO DEL SOFTWARE
+
+Se implementaron las funcionalidades del videojuego
+mediante variables, funciones, estructuras condicionales,
+ciclos, eventos y manejo de archivos.
+
+UNIDAD 4. TÉCNICAS DE PROGRAMACIÓN
+
+Se organizó el código en funciones, se aplicaron
+estructuras lógicas y se realizaron pruebas para
+comprobar el comportamiento del sistema.
+
+La integración de estas unidades permitió transformar
+la planificación inicial en una solución informática
+funcional.
