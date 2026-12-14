@@ -57,4 +57,4 @@ del videojuego y detectar posibles errores antes de su entrega.
 | CP-07 | Se detecta la colisión con las paredes. | Aprobada |
 | CP-08 | Se detecta la colisión con el cuerpo. | Aprobada |
 | CP-09 | El récord permanece guardado. | Aprobada |
-| CP-10 | Completar el tablero muestra el mensaje de victoria. | Pendiente de prueba |
+|| CP-10 | Completar el tablero muestra el mensaje de victoria. | Aprobada |
